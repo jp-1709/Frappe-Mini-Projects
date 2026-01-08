@@ -1,6 +1,6 @@
-### Demo
+### Demo app
 
-Apps used as demo
+it is an demo app
 
 ### Installation
 

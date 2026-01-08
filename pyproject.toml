@@ -1,9 +1,9 @@
 [project]
 name = "demo_app"
 authors = [
-    { name = "jayprakash", email = "jayprakash.patil@erpdata.in"}
+    { name = "JP", email = "jayprakashpatil@erdata.in"}
 ]
-description = "Apps used as demo"
+description = "it is an demo app"
 requires-python = ">=3.10"
 readme = "README.md"
 dynamic = ["version"]

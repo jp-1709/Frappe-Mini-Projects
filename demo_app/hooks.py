@@ -1,8 +1,8 @@
 app_name = "demo_app"
-app_title = "Demo"
-app_publisher = "jayprakash"
-app_description = "Apps used as demo"
-app_email = "jayprakash.patil@erpdata.in"
+app_title = "Demo app"
+app_publisher = "JP"
+app_description = "it is an demo app"
+app_email = "jayprakashpatil@erdata.in"
 app_license = "mit"
 
 # Apps
@@ -15,7 +15,7 @@ app_license = "mit"
 # 	{
 # 		"name": "demo_app",
 # 		"logo": "/assets/demo_app/logo.png",
-# 		"title": "Demo",
+# 		"title": "Demo app",
 # 		"route": "/demo_app",
 # 		"has_permission": "demo_app.api.permission.has_app_permission"
 # 	}
